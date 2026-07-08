@@ -28,7 +28,7 @@ This bridge allows users to transfer tokens between Arbitrum Sepolia and Optimis
 Clone the repository:
 
 ```bash
-git clone https://github.com/dianalokada/gelato-bridge
+git clone https://github.com/oscar01428/Cross-Chain-Token-Bridge
 ```
 
 Install dependencies:
@@ -60,7 +60,7 @@ CONTRACT_ADDRESS_OPTIMISM_SEPOLIA=0x....
 PRIVATE_KEY=...
 ```
 
-## Smart Contracts block explorers
+# Smart Contracts block explorers
 
 - Arbitrum Sepolia: https://sepolia.arbiscan.io/
 - Optimism Sepolia: https://sepolia-optimism.etherscan.io/
@@ -117,9 +117,6 @@ The Web3 Function code is located in `web3Function/bridge/index.ts`. It listens 
 - Select the source chain
 - Click "Bridge Tokens"
 - Approve the transaction in MetaMask
-
-
-https://github.com/user-attachments/assets/3ff66dea-b62e-498b-a9b0-a78f4c75688a
 
 
 ## Verify the result
